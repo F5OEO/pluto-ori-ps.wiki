@@ -38,7 +38,7 @@ tx/stream/mode : choose stream mode of tx
 ### Transport stream source (for dvbs2-s mode)
 * tx/dvbs2/tssourcemode : Source of transport stream {0 = udp, 1 = file, 2 = internal patern}
 * tx/dvbs2/tssourceaddress : udp adress:port if tssourcemode=udp 
-* tx/dvbs2/tssourcefile : file path if tssourcemode=file. It could be usefull to set up a ntfs sharing file on your PC
+* tx/dvbs2/tssourcefile : file path if tssourcemode=file. It could be usefull to set up a nfs sharing file on your PC
    
 
 
