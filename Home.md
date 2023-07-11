@@ -14,6 +14,10 @@ All references are given above relative to this tree.
 Note that call should be initialized once by sendind a cmd/pluto/system/call with the call, and you should reset the device.
 
 ## General commmands
+* tx/frequency : Frequency in hertz {47Mhz..6000Mhz}
+* tx/gain : Attenuation gain in db{-80..0} by step of 0.25
+* tx/mute : Start/stop tx (and command PTT GPIO) : {0,1}
+
 ## Stream commands
 ### Stream mode
 tx/stream/mode : choose stream mode of tx
