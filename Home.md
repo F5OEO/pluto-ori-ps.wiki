@@ -30,8 +30,11 @@ tx/stream/mode : choose stream mode of tx
 ### Special functions (for dvbs2 modes)
 * tx/dvbs2/fecmode : FEC could be static (standard method) or could be calculated regarding the input stream {fixed,variable}
 * tx/dvbs2/gainvariable : Dynamic gain regarding to fec {0,1}
-
- 
+### Transport stream source (for dvbs2-s mode)
+* tx/dvbs2/tssourcemode : Source of transport stream {0 = udp, 1 = file, 2 = internal patern}
+* tx/dvbs2/tssourceaddress : udp adress:port if tssourcemode=udp 
+* tx/dvbs2/tssourcefile : file path if tssourcemode=file. It could be usefull to set up a ntfs sharing file on your PC
+   
 
 
 
