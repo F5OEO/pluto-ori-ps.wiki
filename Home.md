@@ -39,7 +39,16 @@ tx/stream/mode : choose stream mode of tx
 * tx/dvbs2/tssourcemode : Source of transport stream {0 = udp, 1 = file, 2 = internal patern}
 * tx/dvbs2/tssourceaddress : udp adress:port if tssourcemode=udp 
 * tx/dvbs2/tssourcefile : file path if tssourcemode=file. It could be usefull to set up a nfs sharing file on your PC
-   
+
+## Stream status
+Copmlete status is reported every second.
+Most of the status is reflects the device tree commands, but there are other
+* system/version : version of the current firmware
+* system/device : description of the pluto revision
+* tx/dvbs2/queue : Number of bbframes currently in the buffer. If this number is increasing regularly, it means input stream is too high.
+* tx/dvbs2/ts/bitrate : Theorical bitrate of the input stream calculated from SR and FEC
+* tx/dvbs2/ts/fecvariable : Current FEC when mode is variable fec
+
 
 
 
