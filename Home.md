@@ -31,6 +31,8 @@ tx/stream/mode : choose stream mode of tx
 * tx/dvbs2/frame : set frame type {short,long}
 * tx/dvbs2/pilots : indicates pilots {0,1}
 * tx/dvbs2/sr : set symbole rate {25000..4000000}
+* tx/dvbs2/digitalgain : fine tuning of gain (db) using constellation mapping {-20..3} (works only in qpsk right now)
+
 ### Special functions (for dvbs2 modes)
 * tx/dvbs2/fecmode :  {fixed,variable} FEC could be static (standard method) or could be calculated regarding the input stream. This dynamic FEC is at least the fec you set with tx/dvbs2/fec. In order to have a goid dynamic range, set fec to 1/4.
 * tx/dvbs2/fecrange {0..11} : When in variable, this constraint the max fec : initial fec+fecrange
