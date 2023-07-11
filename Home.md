@@ -13,5 +13,27 @@ All references are given above relative to this tree.
 
 Note that call should be initialized once by sendind a cmd/pluto/system/call with the call, and you should reset the device.
 
-##
+## General commmands
+## Stream commands
+### Stream mode
+tx/stream/mode : choose stream mode of tx
+1. test : generate a tone
+2. pass : (default mode at reboot) : passtrough mode, pluto could be used with third party software (gnuradio ...)
+3. dvbs2-ts : dvbs2 with transport stream 
+4. dvbs2-gse : dvbs2 with generic encapsulation (ip over dvb)
+### Modulation setting (for dvbs2 modes)
+* tx/dvbs2/fec : set FEC {1/4,1/3,2/5,3/5,4/5,8/9,9/10}
+* tx/dvbs2/constel : set constellation {qpsk,8psk,16apsk,32apsk}
+* tx/dvbs2/frame : set frame type {short,long}
+* tx/dvbs2/pilots : indicates pilots {0,1}
+* tx/dvbs2/sr : set symbole rate {25000..4000000}
+### Special functions (for dvbs2 modes)
+* tx/dvbs2/fecmode : FEC could be static (standard method) or could be calculated regarding the input stream {fixed,variable}
+* tx/dvbs2/gainvariable : Dynamic gain regarding to fec {0,1}
+
+ 
+
+
+
+ 
  
