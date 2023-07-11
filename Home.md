@@ -43,7 +43,7 @@ tx/stream/mode : choose stream mode of tx
 ## Stream status
 Copmlete status is reported every second.
 Most of the status is reflects the device tree commands, but there are other
-* system/version : version of the current firmware
+* system/version : version of the current firmware. For example 0.3 is a tag version. O.3-1-gdb8 means one commit after the tag (intermediate version) 
 * system/device : description of the pluto revision
 * tx/dvbs2/queue : Number of bbframes currently in the buffer. If this number is increasing regularly, it means input stream is too high.
 * tx/dvbs2/ts/bitrate : Theorical bitrate of the input stream calculated from SR and FEC
