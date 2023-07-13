@@ -36,7 +36,7 @@ Note that call should be initialized once by sendind a cmd/pluto/system/call wit
 A first command should be perform before system could accept other commands : could be run only once ! This is the only command which not follow the general subtree. A reboot is required after that.
 * cmd/pluto/call : Set your callsign which will become the root of cmd and status
 * system/longmynd : {on,off} Launch longmynd process if a minitiouner us available on usb of pluto
-* /system/reboot : {anything} Reboot the system
+* system/reboot : {anything} Reboot the system
  
 ## General commands
 * tx/frequency : Frequency in hertz {47Mhz..6000Mhz}
