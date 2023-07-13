@@ -1,3 +1,18 @@
+# PlutoDVB2 Firmware
+## Description
+PlutoDVB2 firmware is a dvb dedicated firmware. It uses dvbs2 modulator in fpga ([https://github.com/OpenResearchInstitute/dvb_fpga/tree/master](https://github.com/OpenResearchInstitute/dvb_fpga/tree/master))
+
+It can handle transport stream for video and also ip (dvb-gse).
+
+It could also be used as a standard pluto and can be used by third party software like gnuradio, sdrconsole...with a PTT function on gpio.
+
+## Some special features
+In dvbs2, modulation parameters could be changed regularly on bbframe granularity. Several strategies could be used to use this. A special mode called variable fec is able to change fec depending on input stream. In this mode null padding (pid 8191) is removed, thus some timing could be wrong with transport stream analysers (PCR). However, it should be handled by video players (vlc, ffplay).
+
+Main advantage is that you don't waste power with padding when the input stream is simple to encode (pattern for example) : it is used to increase correction errors which then should be decoded easier by receivers in difficullt propagation condition or small dish on qo-100.
+
+
+
 # MQTT Quick reference
 
 ## General
@@ -31,7 +46,7 @@ tx/stream/mode : choose stream mode of tx
 * tx/dvbs2/frame : set frame type {short,long}
 * tx/dvbs2/pilots : indicates pilots {0,1}
 * tx/dvbs2/sr : set symbole rate {25000..4000000}
-* tx/dvbs2/digitalgain : fine tuning of gain (db) using constellation mapping {-20..3} (works only in qpsk right now)
+* tx/dvbs2/digitalgain : fine tuning of gain (db) using constellation mapping {-20..3} step is 0.01db
 
 ### Special functions (for dvbs2 modes)
 * tx/dvbs2/fecmode :  {fixed,variable} FEC could be static (standard method) or could be calculated regarding the input stream. This dynamic FEC is at least the fec you set with tx/dvbs2/fec. In order to have a goid dynamic range, set fec to 1/4.
