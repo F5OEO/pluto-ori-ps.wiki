@@ -70,6 +70,14 @@ Most of the status is reflects the device tree commands, but there are other
 * tx/dvbs2/ts/bitrate : Theorical bitrate of the input stream calculated from SR and FEC
 * tx/dvbs2/ts/fecvariable : Current FEC when mode is variable fec
 
+# Helpers/GUI 
+
+This firmware is focused on a robust dvbs2 kernel. Human interface is out of scope, but interface to kernel should be easy with various way to implement.
+Here is some known helpers/gui from contributors (thanks them) : 
+* F4HSL : batch files for windows, Quickstart documentation
+* PE2JKO : Node-Red implementation [https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2](https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2) 
+* DL5OCD : DATV-NotsoEasy starting with 0.94 version
+
 
 
 
