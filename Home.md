@@ -35,6 +35,7 @@ Note that call should be initialized once by sendind a cmd/pluto/system/call wit
 ## Setup commands
 A first command should be perform before system could accept other commands : could be run only once ! This is the only command which not follow the general subtree. A reboot is required after that.
 * cmd/pluto/call : Set your callsign which will become the root of cmd and status
+* system/longmynd : {on,off} Launch longmynd process if a minitiouner us available on usb of pluto
  
 ## General commands
 * tx/frequency : Frequency in hertz {47Mhz..6000Mhz}
@@ -73,6 +74,10 @@ Most of the status is reflects the device tree commands, but there are other
 * tx/dvbs2/queue : Number of bbframes currently in the buffer. If this number is increasing regularly, it means input stream is too high.
 * tx/dvbs2/ts/bitrate : Theorical bitrate of the input stream calculated from SR and FEC
 * tx/dvbs2/ts/fecvariable : Current FEC when mode is variable fec
+
+## GSE parameters
+* ip/tunadress : ip address of your source (hope to be unique)
+* ip/iptables : send ip tables commands
 
 # Helpers/GUI 
 
