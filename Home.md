@@ -11,6 +11,10 @@ In dvbs2, modulation parameters could be changed regularly on bbframe granularit
 
 Main advantage is that you don't waste power with padding when the input stream is simple to encode (pattern for example) : it is used to increase correction errors which then should be decoded easier by receivers in difficullt propagation condition or small dish on qo-100.
 
+## Limitations
+
+Roll-off is fixed by design : 0.25
+SymbolRate beetween 62.5KS and 4MS.
 
 
 # MQTT Quick reference
@@ -46,7 +50,7 @@ tx/stream/mode : choose stream mode of tx
 * tx/dvbs2/frame : set frame type {short,long}
 * tx/dvbs2/pilots : indicates pilots {0,1}
 * tx/dvbs2/sr : set symbole rate {25000..4000000}
-* tx/dvbs2/digitalgain : fine tuning of gain (db) using constellation mapping {-20..3} step is 0.01db
+* tx/dvbs2/digitalgain : fine tuning of gain (db) using constellation mapping {-20..3} step is 0.01db (only qpsk compatible)
 
 ### Special functions (for dvbs2 modes)
 * tx/dvbs2/fecmode :  {fixed,variable} FEC could be static (standard method) or could be calculated regarding the input stream. This dynamic FEC is at least the fec you set with tx/dvbs2/fec. In order to have a goid dynamic range, set fec to 1/4.
