@@ -9,11 +9,11 @@ It could also be used as a standard pluto and can be used by third party softwar
 ## Some special features
 In dvbs2, modulation parameters could be changed regularly on bbframe granularity. Several strategies could be used to use this. A special mode called variable fec is able to change fec depending on input stream. In this mode null padding (pid 8191) is removed, thus some timing could be wrong with transport stream analysers (PCR). However, it should be handled by video players (vlc, ffplay).
 
-Main advantage is that you don't waste power with padding when the input stream is simple to encode (pattern for example) : it is used to increase correction errors which then should be decoded easier by receivers in difficullt propagation condition or small dish on qo-100.
+Main advantage is that you don't waste power with padding when the input stream is simple to encode (pattern for example) : it is used to increase correction errors which then should be decoded easier by receivers in difficult propagation condition or small dish on qo-100.
 
 ## Limitations
 
-Roll-off is fixed by design : 0.25
+Roll-off is fixed by design : 0.20
 
 SymbolRate beetween 62.5KS and 4MS.
 
