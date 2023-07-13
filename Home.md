@@ -15,7 +15,7 @@ Main advantage is that you don't waste power with padding when the input stream 
 
 Roll-off is fixed by design : 0.20
 
-SymbolRate beetween 62.5KS and 4MS.
+SymbolRate beetween 20KS and 4MS.
 
 # MQTT Quick reference
 
