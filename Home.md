@@ -86,7 +86,7 @@ This firmware is focused on a robust dvbs2 kernel. Human interface is out of sco
 Here is some known helpers/gui from contributors (thanks them) : 
 * F4HSL : batch files for windows, Quickstart documentation
 * PE2JKO : Node-Red implementation [https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2](https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2) 
-* DL5OCD : DATV-NotsoEasy starting with 0.94 version
+* DL5OCD : [DATV-NotsoEasy starting with 0.94 version](https://drive.google.com/file/d/1dwJjqGvSFw4En6y8rm2a_SCgKVhA-EAQ/view?usp=sharing)
 
 
 
