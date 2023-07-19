@@ -11,6 +11,10 @@ In dvbs2, modulation parameters could be changed regularly on bbframe granularit
 
 Main advantage is that you don't waste power with padding when the input stream is simple to encode (pattern for example) : it is used to increase correction errors which then should be decoded easier by receivers in difficult propagation condition or small dish on qo-100.
 
+## Extensions
+* 2 CPUs enable by default
+* Frequency extension Tx/Rx : 46.875Mhz-6Ghz
+
 ## Limitations
 
 Roll-off is fixed by design : 0.20
