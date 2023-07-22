@@ -9,14 +9,13 @@ It could also be used as a standard pluto and can be used by third party softwar
 ## Hardware
 Pluto Rev B and D are supported. PlutoPlus and AntSDR soon.
 
-A recommended setup is to use Pluto over ethernet instead of usb. Several recent usb to ethernet adapters has successfully been tested : 
-*  https://www.amazon.fr/dp/B07K1PSVG5?psc=1&ref=ppx_yo2ov_dt_b_product_details
-* 
+A recommended setup is to use Pluto over ethernet instead of usb.
 
-## Some special features
-In dvbs2, modulation parameters could be changed regularly on bbframe granularity. Several strategies could be used to use this. A special mode called variable fec is able to change fec depending on input stream. In this mode null padding (pid 8191) is removed, thus some timing could be wrong with transport stream analyzers (PCR). However, it should be handled by video players (vlc, ffplay).
+Several recent usb to ethernet adapters has successfully been tested : 
+* https://www.amazon.fr/dp/B07K1PSVG5?psc=1&ref=ppx_yo2ov_dt_b_product_details
+* https://www.amazon.fr/dp/B0871ZHCKK?psc=1&ref=ppx_yo2ov_dt_b_product_details
 
-Main advantage is that you don't waste power with padding when the input stream is simple to encode (pattern for example) : it is used to increase correction errors which then should be decoded easier by receivers in difficult propagation condition or small dish on qo-100.
+For easy GSE operation, a minitiouner plugged on the ethernet hub adapter is recommanded.
 
 ## Extensions
 * 2 CPUs enable by default
@@ -27,6 +26,11 @@ Main advantage is that you don't waste power with padding when the input stream 
 Roll-off is fixed by design : 0.20
 
 SymbolRate beetween 20KS and 4MS.
+
+## Some special features
+In dvbs2, modulation parameters could be changed regularly on bbframe granularity. Several strategies could be used to use this. A special mode called variable fec is able to change fec depending on input stream. In this mode null padding (pid 8191) is removed, thus some timing could be wrong with transport stream analyzers (PCR). However, it should be handled by video players (vlc, ffplay).
+
+Main advantage is that you don't waste power with padding when the input stream is simple to encode (pattern for example) : it is used to increase correction errors which then should be decoded easier by receivers in difficult propagation condition or small dish on qo-100.
 
 # MQTT Quick reference
 
@@ -95,7 +99,7 @@ Most of the status is reflects the device tree commands, but there are other
 
 This firmware is focused on a robust dvbs2 kernel. Human interface is out of scope, but interface to kernel should be easy with various way to implement.
 Here is some known helpers/gui from contributors (thanks them) : 
-* F4HSL : batch files for windows, Quickstart documentation
+* F4HSL : batch files for windows, Quickstart documentation (included in the drive link)
 * PE2JKO : Node-Red implementation [https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2](https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2) 
 * DL5OCD : [DATV-NotsoEasy starting with 0.94 version](https://drive.google.com/file/d/1dwJjqGvSFw4En6y8rm2a_SCgKVhA-EAQ/view?usp=sharing)
 * F5UII : DATV Hamscreen ...work in progress
