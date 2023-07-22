@@ -19,7 +19,9 @@ Each new firmware is tagged with a git commit. Name is created with :
 * Number of commits since the current tag
 * Short version of commit
 
-For example, PlutoDVB2-0.3-11-g1581cc1 refere to the firmware built  
+For example, PlutoDVB2-0.3-11-g1581cc1.
+
+You can check which commit is referenced to by reading commits history at [ refere to the firmware built  ](https://github.com/F5OEO/pluto-ori-ps/commits/main)
 
 ## Hardware
 Pluto Rev B and D are supported. PlutoPlus and AntSDR soon.
