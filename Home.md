@@ -121,7 +121,9 @@ Here is some known helpers/gui from contributors (thanks them) :
 * DL5OCD : [DATV-NotsoEasy starting with 0.94 version](https://drive.google.com/file/d/1dwJjqGvSFw4En6y8rm2a_SCgKVhA-EAQ/view?usp=sharing)
 * F5UII : DATV Hamscreen ...work in progress
 
-
+# Support
+If you want to support the project and help me replacing pluto burnt during development , feel free to make a donation : 
+https://www.paypal.me/f5oeo
 
 
  
