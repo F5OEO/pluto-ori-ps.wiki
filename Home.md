@@ -6,8 +6,15 @@ It can handle transport stream for video and also ip (dvb-gse).
 
 It could also be used as a standard pluto and can be used by third party software like gnuradio, sdrconsole...with a PTT function on gpio.
 
+## Hardware
+Pluto Rev B and D are supported. PlutoPlus and AntSDR soon.
+
+A recommended setup is to use Pluto over ethernet instead of usb. Several recent usb to ethernet adapters has successfully been tested : 
+*  https://www.amazon.fr/dp/B07K1PSVG5?psc=1&ref=ppx_yo2ov_dt_b_product_details
+* 
+
 ## Some special features
-In dvbs2, modulation parameters could be changed regularly on bbframe granularity. Several strategies could be used to use this. A special mode called variable fec is able to change fec depending on input stream. In this mode null padding (pid 8191) is removed, thus some timing could be wrong with transport stream analysers (PCR). However, it should be handled by video players (vlc, ffplay).
+In dvbs2, modulation parameters could be changed regularly on bbframe granularity. Several strategies could be used to use this. A special mode called variable fec is able to change fec depending on input stream. In this mode null padding (pid 8191) is removed, thus some timing could be wrong with transport stream analyzers (PCR). However, it should be handled by video players (vlc, ffplay).
 
 Main advantage is that you don't waste power with padding when the input stream is simple to encode (pattern for example) : it is used to increase correction errors which then should be decoded easier by receivers in difficult propagation condition or small dish on qo-100.
 
@@ -34,7 +41,7 @@ Example of status if call is F5OEO : dt/pluto/F5OEO/ this could be called the ma
 
 All references are given above relative to this tree. 
 
-Note that call should be initialized once by sendind a cmd/pluto/system/call with the call, and you should reset the device.
+Note that call should be initialized once by sending a cmd/pluto/system/call with the call, and you should reset the device.
 
 ## Setup commands
 A first command should be perform before system could accept other commands : could be run only once ! This is the only command which not follow the general subtree. A reboot is required after that.
@@ -72,12 +79,12 @@ tx/stream/mode : choose stream mode of tx
 * tx/dvbs2/tssourcefile : file path if tssourcemode=file. It could be usefull to set up a nfs sharing file on your PC
 
 ## Stream status
-Copmlete status is reported every second.
+Complete status is reported every second.
 Most of the status is reflects the device tree commands, but there are other
 * system/version : version of the current firmware. For example 0.3 is a tag version. 0.3-1-gdb8 means one commit after the tag 0.3 (intermediate version) and the actual commit is gdb8.  
 * system/device : description of the pluto revision
 * tx/dvbs2/queue : Number of bbframes currently in the buffer. If this number is increasing regularly, it means input stream is too high.
-* tx/dvbs2/ts/bitrate : Theorical bitrate of the input stream calculated from SR and FEC
+* tx/dvbs2/ts/bitrate : Theoretical bitrate of the input stream calculated from SR and FEC
 * tx/dvbs2/ts/fecvariable : Current FEC when mode is variable fec
 
 ## GSE parameters
