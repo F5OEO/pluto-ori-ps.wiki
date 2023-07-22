@@ -6,6 +6,21 @@ It can handle transport stream for video and also ip (dvb-gse).
 
 It could also be used as a standard pluto and can be used by third party software like gnuradio, sdrconsole...with a PTT function on gpio.
 
+## Download beta firmware
+You can download the pluto.frm at https://drive.google.com/drive/folders/10O82NgRc98lB2WofONvFOjZutOJEtm77
+Note that it is still a beta version and mainly for experimenters.
+
+Feedbacks are welcome on https://groups.io/g/plutodvb
+
+### Version of firmware
+Each new firmware is tagged with a git commit. Name is created with : 
+* Name : PlutoDVB2
+* Current tag 
+* Number of commits since the current tag
+* Short version of commit
+
+For example, PlutoDVB2-0.3-11-g1581cc1 refere to the firmware built  
+
 ## Hardware
 Pluto Rev B and D are supported. PlutoPlus and AntSDR soon.
 
