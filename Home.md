@@ -112,14 +112,25 @@ Most of the status is reflects the device tree commands, but there are other
 * ip/tunadress : ip address of your source (hope to be unique)
 * ip/iptables : send ip tables commands
 
+## Spectrum
+A live spectrum is available through a websocket and a webpage is available.
+* rx/stream/mode : webfft to enable the spectrum
+* rx/webfft/frequency : set the central rx frequency
+* rx/webfft/span : set desired span. The result span could be greater than that.
+* rx/webfft/average : number of averaging (smooth spectrum but less responsive)
+* rx/webfft/rangemin : set the min range
+* rx/webfft/rangemax : set the max range
+* rx/webfft/autoscale : try to autoscale depending on the current spectrum
+
 # Helpers/GUI 
 
 This firmware is focused on a robust dvbs2 kernel. Human interface is out of scope, but interface to kernel should be easy with various way to implement.
 Here is some known helpers/gui from contributors (thanks them) : 
 * F4HSL : batch files for windows, Quickstart documentation (included in the drive link)
-* PE2JKO : Node-Red implementation [https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2](https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2) 
+* PE2JKO : First Node-Red implementation [https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2](https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2) 
 * DL5OCD : [DATV-NotsoEasy starting with 0.94 version](https://drive.google.com/file/d/1dwJjqGvSFw4En6y8rm2a_SCgKVhA-EAQ/view?usp=sharing)
 * F5UII : DATV Hamscreen ...work in progress
+* ZS1SCI/DL5OCD : A Node-Red graphical interface [https://github.com/Psynosaur/DATV-Red](https://github.com/Psynosaur/DATV-Red)
 
 # Support
 If you want to support the project and help me replacing pluto burnt during development , feel free to make a donation : 
