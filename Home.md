@@ -1,4 +1,4 @@
-# PlutoDVB2 Firmware
+# PlutoDVB2 Firmware (2023)
 ## Description
 PlutoDVB2 firmware is a dvb dedicated firmware. It uses dvbs2 modulator in fpga ([https://github.com/OpenResearchInstitute/dvb_fpga/tree/master](https://github.com/OpenResearchInstitute/dvb_fpga/tree/master))
 
