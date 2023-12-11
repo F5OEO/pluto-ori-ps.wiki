@@ -108,9 +108,10 @@ Most of the status is reflects the device tree commands, but there are other
 * tx/dvbs2/ts/bitrate : Theoretical bitrate of the input stream calculated from SR and FEC
 * tx/dvbs2/ts/fecvariable : Current FEC when mode is variable fec
 
-## GSE parameters
+## Network (usefull for GSE)
 * ip/tunadress : ip address of your source (hope to be unique)
 * ip/iptables : send ip tables commands
+* ip/route : send route commands (example : add -net 44.0.0.0/24 gw 44.0.0.1)
 
 ## Spectrum
 A live spectrum is available through a websocket and a webpage is available.
