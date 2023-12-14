@@ -123,6 +123,14 @@ A live spectrum is available through a websocket and a webpage is available.
 * rx/webfft/rangemax : set the max range
 * rx/webfft/autoscale : try to autoscale depending on the current spectrum
 
+## Minitiouner control with longmynd ([https://github.com/F5OEO/longmynd](https://github.com/F5OEO/longmynd))
+By default topic should be post under cmd/longmynd until an $ID is defined : cmd/longmynd/$ID 
+* sr : Symbol rate in KS
+* frequency : Tuning frequency in khz
+* swport : RF input port : 0 or 1
+* tsip : ip to output. Port is always 1234. Output format is transport stream or bbframe depending on received signal
+* polar : LNB polarisation voltage : {h,v,n} horizontal, vertical, no voltage  
+
 # Helpers/GUI 
 
 This firmware is focused on a robust dvbs2 kernel. Human interface is out of scope, but interface to kernel should be easy with various way to implement.
