@@ -107,6 +107,7 @@ Most of the status is reflects the device tree commands, but there are other
 * tx/dvbs2/queue : Number of bbframes currently in the buffer. If this number is increasing regularly, it means input stream is too high.
 * tx/dvbs2/ts/bitrate : Theoretical bitrate of the input stream calculated from SR and FEC
 * tx/dvbs2/ts/fecvariable : Current FEC when mode is variable fec
+* tx/dvbs2/ts/ccerror : Report PID which contain latest cc error 
 
 ## Network (usefull for GSE)
 * ip/tunadress : ip address of your source (hope to be unique)
