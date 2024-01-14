@@ -90,6 +90,7 @@ tx/stream/mode : choose stream mode of tx
 * tx/dvbs2/sr : set symbole rate {25000..4000000}
 * tx/dvbs2/digitalgain : fine tuning of gain (db) using constellation mapping {-20..3} step is 0.01db (only qpsk compatible)
 
+
 ### Special functions (for dvbs2 modes)
 * tx/dvbs2/fecmode :  {fixed,variable} FEC could be static (standard method) or could be calculated regarding the input stream. This dynamic FEC is at least the fec you set with tx/dvbs2/fec. In order to have a goid dynamic range, set fec to 1/4.
 * tx/dvbs2/fecrange {0..11} : When in variable, this constraint the max fec : initial fec+fecrange
@@ -98,6 +99,7 @@ tx/stream/mode : choose stream mode of tx
 * tx/dvbs2/tssourcemode : Source of transport stream {0 = udp, 1 = file, 2 = internal patern}
 * tx/dvbs2/tssourceaddress : adress:port if tssourcemode=udp 
 * tx/dvbs2/tssourcefile : file path if tssourcemode=file. It could be usefull to set up a nfs sharing file on your PC
+* tx/dvbs2/firfiletr : {0,1} : 0 is 0.20 rolloff, 1 is 0.15 Rollof (output filtering mode)
 
 ## Stream status
 Complete status is reported every second.
