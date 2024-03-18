@@ -82,6 +82,8 @@ tx/stream/mode : choose stream mode of tx
 2. pass : (default mode at reboot) : passtrough mode, pluto could be used with third party software (gnuradio ...)
 3. dvbs2-ts : dvbs2 with transport stream 
 4. dvbs2-gse : dvbs2 with generic encapsulation (ip over dvb)
+5. dvbs : dvbs (only ts input)
+
 ### Modulation setting (for dvbs2 modes)
 * tx/dvbs2/fec : set FEC {1/4,1/3,2/5,3/5,4/5,8/9,9/10}
 * tx/dvbs2/constel : set constellation {qpsk,8psk,16apsk,32apsk}
